@@ -1,0 +1,8 @@
+{
+  "name": "Intelligent Cloud Deployment System Simulator",
+  "description": "A high-fidelity simulation of an AWS-like cloud environment with auto-scaling, microservices, and CI/CD pipelines, featuring real-time metrics and a built-in Python/Docker code generator.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
